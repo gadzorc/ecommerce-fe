@@ -4,14 +4,16 @@ import Dashboard from "@/pages/Dashboard/Dashboard.vue"
 import ExamPage from "@/pages/Exam/ExamPage.vue"
 import BlankPage from "@/pages/BlankPage.vue"
 import ExamResultPage from "@/pages/Exam/ExamResultPage.vue"
+import Products from "@/pages/products/products.vue"
 
 const routes = [
   { path: "/", redirect: "/login" },
-  { path: "/login", component: Login, meta: { layout: "auth", title: "Login – SMK PAKEM" } },
-  { path: "/dashboard", component: Dashboard , meta: { layout: "app", requiresAuth: true, title: "Dashboard – SMK PAKEM" } },
-  { path: "/exam/:id", component: ExamPage , meta: { layout: "auth", requiresAuth: true, title: "Exam – SMK PAKEM" } },
-  { path: "/exam-results", component: ExamResultPage , meta: { layout: "auth", requiresAuth: true, title: "Blank – SMK PAKEM" } },
-  { path: "/blank", component: BlankPage , meta: { layout: "app", requiresAuth: true, title: "Blank – SMK PAKEM" } },
+  { path: "/login", component: Login, meta: { layout: "auth", title: "Login – ecommerce" } },
+  { path: "/dashboard", component: Dashboard , meta: { layout: "app", requiresAuth: true, title: "Dashboard – ecommerce" } },
+  { path: "/exam/:id", component: ExamPage , meta: { layout: "auth", requiresAuth: true, title: "Exam – ecommerce" } },
+  { path: "/exam-results", component: ExamResultPage , meta: { layout: "auth", requiresAuth: true, title: "Blank – ecommerce" } },
+  { path: "/blank", component: BlankPage , meta: { layout: "app", requiresAuth: true, title: "Blank – ecommerce" } },
+   { path: "/products", component: Products , meta: { layout: "app", requiresAuth: true, title: "Products – ecommerce" } },
 ]
 
 export const router = createRouter({

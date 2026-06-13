@@ -127,7 +127,8 @@ import {
   Building,
   ClipboardList,
   Calendar,
-  Settings
+  Settings,
+  Barcode
 } from "lucide-vue-next"
 import {
   Collapsible,
@@ -152,6 +153,7 @@ import {
 } from "@/components/ui/tooltip"
 import { useRoute } from "vue-router"
 import { computed, ref, watch } from "vue"
+import Products from "@/pages/products/products.vue"
 
 const props = defineProps<SidebarProps>()
 const route = useRoute()
@@ -164,6 +166,10 @@ interface NavItem {
 }
 
 const openStates = ref<Record<string, boolean>>({})
+const test = [
+  { vue: "vue" },
+  { vue: "vue" },
+ ] as NavItem[]
 
 // Update nav items untuk lebih relevan dengan dashboard ujian
 const navMain = computed<NavItem[]>(() => [
@@ -196,6 +202,11 @@ const navMain = computed<NavItem[]>(() => [
     title: "Pengaturan",
     url: "/setting#",
     icon: Settings,
+  },
+  {
+    title: "Produk",
+    url: "/products",
+    icon: Barcode,
   }
 ])
 

@@ -11,12 +11,12 @@
                     <div class="mb-4">
                       <div class="w-20 h-20 rounded-full bg-primary/10 flex items-center justify-center mx-auto">
                         <div class="w-12 h-12 rounded-full bg-gradient-to-r from-primary to-primary/60 flex items-center justify-center">
-                          <img src="../assets/logo_smk_pakem.png" alt="Pengerjaan App" class="h-8 w-8 text-primary-foreground" />
+                          <img src="../assets/logo_smk_pakem.png" alt="ecommerce" class="h-8 w-8 text-primary-foreground" />
                         </div>
                       </div>
                     </div>
                     <div>
-                      <h1 class="text-2xl font-bold text-card-foreground mb-1">Pengerjaan App</h1>
+                      <h1 class="text-2xl font-bold text-card-foreground mb-1">ecommerce</h1>
                       <p class="text-sm text-muted-foreground">Sistem Ujian Online</p>
                     </div>
                 </div>
